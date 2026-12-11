@@ -163,11 +163,6 @@ the examples contain complete descriptor construction and report encoders.
 
 ## Downloads and build
 
-Demo/evaluation driver source is available; see [driver/README.md](driver/README.md) for
-build instructions and separate evaluation-source terms. Those terms apply to
-Titan-authored driver code. Third-party source licenses and existing application/SDK
-licenses remain applicable. Full/commercial implementation and private signing or
-activation material are excluded.
 
 The [latest release](https://github.com/TitanCSA/Vdevice/releases/latest) provides
 both standalone installers, examples, SDK sources, the Microsoft-signed driver
@@ -185,7 +180,7 @@ docs/ Tests/       API, installation and verification
 
 Build with Visual Studio 2022 Desktop C++, a Windows SDK, CMake and .NET Framework
 reference assemblies: `powershell -ExecutionPolicy Bypass -File .\Build.ps1`.
-This builds user-mode components and runs offline tests. **Demo/evaluation driver source is documented in [driver/README.md](driver/README.md).** User-mode source is [MIT](LICENSE); prebuilt driver binaries have
+This builds user-mode components and runs offline tests. User-mode source is [MIT](LICENSE); prebuilt driver binaries have
 [separate terms](licenses/BINARY-LICENSE.txt).
 
 ## Demo edition and related projects
